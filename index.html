@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Snake Game</title>
+</head>
+<body>
+
+    <div class="game-container">
+
+        <div class="header-title">
+            <h1>Jogo da Cobrinha</h1>
+            <div class="score-text">Pontuação: <span class="score--value">0</span></div>
+        </div>
+
+        <!-- canvas 600×600 -->
+        <canvas width="600" height="600"></canvas>
+
+        <div class="instructions">
+            Use as setas do teclado para controlar a cobra<br>
+            ↑ Cima  ↓ Baixo  ← Esquerda  → Direita
+        </div>
+    </div>
+
+    <!-- Tela de início -->
+    <div class="start-screen">
+        Pressione Iniciar
+        <button class="btn-start">Iniciar Jogo</button>
+    </div>
+
+    <!-- Tela de Game Over -->
+    <div class="menu-screen">
+        <span class="game-over">Game Over</span>
+        <span class="final-score">Score <span>00</span></span>
+
+        <button class="btn-play">Jogar novamente</button>
+    </div>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
